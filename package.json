@@ -62,7 +62,7 @@
     "react-dom": ">= 18.2.0"
   },
   "dependencies": {
-    "@cloakui/react-primitives": "^0.3.3"
+    "@cloakui/react-primitives": "workspace:*"
   },
   "publishConfig": {
     "access": "public"
